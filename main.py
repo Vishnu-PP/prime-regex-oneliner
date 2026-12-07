@@ -11,7 +11,7 @@ into equal blocks".
 """
 import os
 
-ENTRY = r"""import re;print([n for n in range(2,50) if not re.fullmatch(r'(11+?)\1+','1'*n)])"""
+ENTRY = r"""import re;print([n for n in range(2,100)if not re.fullmatch(r'(11+?)\1+','1'*n)])"""
 
 
 def main() -> None:
